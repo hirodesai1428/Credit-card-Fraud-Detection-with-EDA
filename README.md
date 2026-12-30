@@ -130,3 +130,4 @@ For inference, input data must use the same feature names and preprocessing step
 ## Author
 
 **Hiro Desai**
+M.Sc.IT | Python | Machine Learning | Computer Vision
