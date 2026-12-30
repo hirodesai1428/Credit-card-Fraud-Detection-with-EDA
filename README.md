@@ -129,7 +129,4 @@ For inference, input data must use the same feature names and preprocessing step
 
 ## Author
 
-**Your Name**
-
-Update this section with your name, GitHub profile, or contact details before publishing.
-"# Credit-card-Fraud-Detection" 
+**Hiro Desai**
