@@ -127,7 +127,7 @@ For inference, input data must use the same feature names and preprocessing step
 - Test alternative imbalance-handling approaches.
 - Build a user interface or API for transaction scoring, ensuring the same preprocessing pipeline is applied consistently.
 
-## Author
+## 👨‍💻 Author
 
-**Hiro Desai**
+**Hiro Desai**  
 M.Sc.IT | Python | Machine Learning | Computer Vision
